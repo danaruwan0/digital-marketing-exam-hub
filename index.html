@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1226">
+  <meta name="description" content="Digital Marketing exam study platform: notes, quizzes, mock exam and progress tracking.">
+  <title>Digital Marketing Exam Prep</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f6bff'/><path d='M7 23l6-7 5 4 7-11' stroke='white' stroke-width='3' fill='none'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <span class="topbar-title">DM Exam Prep</span>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-action="lang" data-lang="en" aria-label="English">EN</button>
+      <button data-action="lang" data-lang="si" aria-label="Sinhala" lang="si">සිං</button>
+    </div>
+  </header>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark">📈</span>
+      <div><strong>DM Exam Prep</strong><small>Digital Marketing</small></div>
+    </div>
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="side-foot">
+      <span class="side-label">Language · <span lang="si">භාෂාව</span></span>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-action="lang" data-lang="en">English</button>
+        <button data-action="lang" data-lang="si" lang="si">සිංහල</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="alertdialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalText">
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <div class="btn-row">
+        <button class="btn ghost" id="modalCancel"></button>
+        <button class="btn" id="modalOk"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">Please enable JavaScript to use this study site.</p></noscript>
+
+  <script src="notes.js"></script>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
